@@ -6,6 +6,14 @@ Registro automático de atividades significativas realizadas pelo Claude Code ne
 
 <!-- Entradas mais recentes primeiro -->
 
+## 2026-11-16 — Criação da Skill: gerar-arq-evidencia-com-base-nos-testes
+
+**Atividade:** Configuração
+**Escopo:** Skill 4 — geração de arquivos de evidência de teste (.docx)
+**Resultado:** Criado `skills/gerar-arq-evidencia-com-base-nos-testes/SKILL.MD` com suporte a dois modos (xlsx ou prompt), script Python de geração via `shutil.copy2`, nomenclatura `01 - Título.docx` e salvamento em `docs/arquivos_evidencia_test_cases/`
+
+---
+
 ## 2026-11-10 — Análise de QA: US 1747321 — [RT-Emissão][VT] [Base sem ISS] Calcular e guardar IBS/CBS
 
 **Atividade:** Análise de US

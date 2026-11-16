@@ -7,7 +7,8 @@
       "Bash(pip install *)",
       "Bash(mkdir -p /home/josealan/Claude/.claude/docs/test_cases)",
       "Bash(mkdir -p /home/josealan/Claude/.claude/rules)",
-      "Write(/home/josealan/Claude/.claude/docs/worklog.md)"
+      "Write(/home/josealan/Claude/.claude/docs/worklog.md)",
+      "mcp__azure-devops__wiki"
     ],
     "deny": [
       "Read(//home/josealan/Claude/.claude/Documentacao/bkp/**)",
