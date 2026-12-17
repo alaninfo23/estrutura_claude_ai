@@ -1,5 +1,7 @@
 # Ignorar Documentacao inteira
 /.claude/Documentacao/*
+/memory/*
+/tmp/*
 
 # Manter a pasta principal
 !/.claude/Documentacao/.gitkeep
